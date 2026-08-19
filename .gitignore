@@ -1,5 +1,6 @@
-# Lokale Dev-Konfiguration
-.claude/
+# Lokale Dev-Konfiguration (Skills werden aber versioniert)
+.claude/*
+!.claude/skills/
 
 # Windows
 desktop.ini
