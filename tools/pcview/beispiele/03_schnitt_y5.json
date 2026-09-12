@@ -1,0 +1,40 @@
+{
+  "command": "section",
+  "file": "building.las",
+  "cut": "y = 5.00 m (local frame)",
+  "thickness_m": 0.3,
+  "points_in_slab": 22531,
+  "frame": {
+    "rotation_deg": 23.0,
+    "rotation_centre_world": [
+      2657404.4917,
+      1245607.3342
+    ],
+    "local_origin_offset": [
+      2657397.4,
+      1245602.3
+    ],
+    "local_origin_in_world": [
+      2657399.9308,
+      1245599.9292
+    ],
+    "local_to_world": "undo the shift (add local_origin_offset), then rotate by +rotation_deg around rotation_centre_world"
+  },
+  "mode": "density",
+  "stride": 1,
+  "image": "03_schnitt_y5.png",
+  "raster": {
+    "width_px": 468,
+    "height_px": 195,
+    "resolution_m_per_px": 0.03,
+    "extent_world": {
+      "umin": 0.0772658004425466,
+      "umax": 14.117265800442546,
+      "vmin": 412.485652795743,
+      "vmax": 418.33565279574304
+    },
+    "pixel_to_world": "u = umin + (col + 0.5) * res ; v = vmin + (row + 0.5) * res   (row 0 = bottom, origin='lower')",
+    "occupied_cells": 4759,
+    "max_points_per_cell": 23
+  }
+}

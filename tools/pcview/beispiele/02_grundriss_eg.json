@@ -1,0 +1,56 @@
+{
+  "command": "plan",
+  "file": "building.las",
+  "slab_z": [
+    413.611,
+    413.811
+  ],
+  "slab_source": "auto storey 0 (floor z=412.511, cut z=413.711)",
+  "frame": {
+    "rotation_deg": 23.0,
+    "rotation_centre_world": [
+      2657404.4917,
+      1245607.3342
+    ],
+    "local_origin_offset": [
+      2657397.4,
+      1245602.3
+    ],
+    "local_origin_in_world": [
+      2657399.9308,
+      1245599.9292
+    ],
+    "local_to_world": "undo the shift (add local_origin_offset), then rotate by +rotation_deg around rotation_centre_world"
+  },
+  "mode": "binary",
+  "stride": 1,
+  "storeys": [
+    {
+      "index": 0,
+      "floor_z": 412.511,
+      "next_level_z": 415.511,
+      "suggested_cut_z": 413.711
+    },
+    {
+      "index": 1,
+      "floor_z": 415.511,
+      "next_level_z": 418.311,
+      "suggested_cut_z": 416.711
+    }
+  ],
+  "image": "02_grundriss_eg.png",
+  "raster": {
+    "width_px": 468,
+    "height_px": 335,
+    "resolution_m_per_px": 0.03,
+    "extent_world": {
+      "umin": 0.08191902283579111,
+      "umax": 14.12191902283579,
+      "vmin": 0.026497537503018975,
+      "vmax": 10.076497537503018
+    },
+    "pixel_to_world": "u = umin + (col + 0.5) * res ; v = vmin + (row + 0.5) * res   (row 0 = bottom, origin='lower')",
+    "occupied_cells": 5095,
+    "max_points_per_cell": 20
+  }
+}

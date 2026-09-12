@@ -1,0 +1,56 @@
+{
+  "png": "pcview/beispiele/01_overview.png",
+  "n_points_scanned": 97669,
+  "bbox_min_world": [
+    2657396.09,
+    1245599.991,
+    412.486
+  ],
+  "bbox_max_world": [
+    2657412.894,
+    1245614.677,
+    418.317
+  ],
+  "local_extent": {
+    "min": [
+      0.077,
+      0.026,
+      412.486
+    ],
+    "max": [
+      14.105,
+      10.052,
+      418.317
+    ]
+  },
+  "storeys": [
+    {
+      "index": 0,
+      "floor_z": 412.511,
+      "next_level_z": 415.511,
+      "suggested_cut_z": 413.711
+    },
+    {
+      "index": 1,
+      "floor_z": 415.511,
+      "next_level_z": 418.311,
+      "suggested_cut_z": 416.711
+    }
+  ],
+  "frame": {
+    "rotation_deg": 23.0,
+    "rotation_centre_world": [
+      2657404.4917,
+      1245607.3342
+    ],
+    "local_origin_offset": [
+      2657397.4,
+      1245602.3
+    ],
+    "local_origin_in_world": [
+      2657399.9308,
+      1245599.9292
+    ],
+    "local_to_world": "undo the shift (add local_origin_offset), then rotate by +rotation_deg around rotation_centre_world"
+  }
+}

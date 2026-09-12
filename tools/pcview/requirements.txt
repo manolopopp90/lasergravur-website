@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+laspy[lazrs]>=2.5
+plyfile>=1.0
